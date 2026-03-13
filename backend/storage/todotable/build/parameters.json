@@ -1,0 +1,5 @@
+{
+  "tableName": "todos",
+  "partitionKeyName": "col1",
+  "partitionKeyType": "S"
+}

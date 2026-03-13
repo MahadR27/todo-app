@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "paths": {
+    "/graphq1": {
+      "name": "/graphq1",
+      "lambdaFunction": "expressgraphq1",
+      "permissions": {
+        "setting": "open"
+      }
+    }
+  }
+}

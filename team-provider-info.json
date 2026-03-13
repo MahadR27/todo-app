@@ -1,0 +1,32 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-todoapp-dev-908b8-authRole",
+      "UnauthRoleArn": "arn:aws:iam::026090539078:role/amplify-todoapp-dev-908b8-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::026090539078:role/amplify-todoapp-dev-908b8-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-todoapp-dev-908b8-deployment",
+      "UnauthRoleName": "amplify-todoapp-dev-908b8-unauthRole",
+      "StackName": "amplify-todoapp-dev-908b8",
+      "StackId": "arn:aws:cloudformation:us-east-1:026090539078:stack/amplify-todoapp-dev-908b8/aba60fc0-1eef-11f1-a173-0affd09127ad",
+      "AmplifyAppId": "d2xw0mmfhvvsz6"
+    },
+    "categories": {
+      "auth": {
+        "todoapp3eb17607": {}
+      },
+      "function": {
+        "expressgraphq1": {
+          "deploymentBucketName": "amplify-todoapp-dev-908b8-deployment",
+          "s3Key": "amplify-builds/expressgraphq1-445970486c4864325469-build.zip"
+        }
+      },
+      "storage": {
+        "todotable": {}
+      },
+      "api": {
+        "expressapi": {}
+      }
+    }
+  }
+}

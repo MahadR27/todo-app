@@ -1,0 +1,131 @@
+{
+  "providers": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-todoapp-dev-908b8-authRole",
+      "UnauthRoleArn": "arn:aws:iam::026090539078:role/amplify-todoapp-dev-908b8-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::026090539078:role/amplify-todoapp-dev-908b8-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-todoapp-dev-908b8-deployment",
+      "UnauthRoleName": "amplify-todoapp-dev-908b8-unauthRole",
+      "StackName": "amplify-todoapp-dev-908b8",
+      "StackId": "arn:aws:cloudformation:us-east-1:026090539078:stack/amplify-todoapp-dev-908b8/aba60fc0-1eef-11f1-a173-0affd09127ad",
+      "AmplifyAppId": "d2xw0mmfhvvsz6"
+    }
+  },
+  "auth": {
+    "todoapp3eb17607": {
+      "service": "Cognito",
+      "providerPlugin": "awscloudformation",
+      "dependsOn": [],
+      "customAuth": false,
+      "frontendAuthConfig": {
+        "socialProviders": [],
+        "usernameAttributes": [],
+        "signupAttributes": [
+          "EMAIL"
+        ],
+        "passwordProtectionSettings": {
+          "passwordPolicyMinLength": 8,
+          "passwordPolicyCharacters": []
+        },
+        "mfaConfiguration": "OFF",
+        "mfaTypes": [
+          "SMS"
+        ],
+        "verificationMechanisms": [
+          "EMAIL"
+        ]
+      },
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-todoapp-dev-908b8-deployment/amplify-cfn-templates/auth/todoapp3eb17607-cloudformation-template.json",
+        "logicalId": "authtodoapp3eb17607"
+      },
+      "lastPushTimeStamp": "2026-03-13T15:35:11.228Z",
+      "output": {
+        "UserPoolId": "us-east-1_pcPMRvXpQ",
+        "AppClientIDWeb": "1v7mgjtb2doav20tp3pts7jnc7",
+        "AppClientID": "5g8srqo1ael4g7e2ualsdtm09d",
+        "IdentityPoolId": "us-east-1:a80689a4-bd63-44c1-bcbd-e34a33c4c4aa",
+        "UserPoolArn": "arn:aws:cognito-idp:us-east-1:026090539078:userpool/us-east-1_pcPMRvXpQ",
+        "IdentityPoolName": "todoapp3eb17607_identitypool_3eb17607__dev",
+        "UserPoolName": "todoapp3eb17607_userpool_3eb17607"
+      },
+      "lastPushDirHash": "uJLAfM7oXpGqykKtu8WY+SB3N3Q="
+    }
+  },
+  "storage": {
+    "todotable": {
+      "service": "DynamoDB",
+      "providerPlugin": "awscloudformation",
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-todoapp-dev-908b8-deployment/amplify-cfn-templates/storage/todotable-cloudformation-template.json",
+        "logicalId": "storagetodotable"
+      },
+      "lastPushTimeStamp": "2026-03-13T15:35:11.228Z",
+      "output": {
+        "PartitionKeyName": "col1",
+        "Region": "us-east-1",
+        "Arn": "arn:aws:dynamodb:us-east-1:026090539078:table/todos-dev",
+        "StreamArn": "arn:aws:dynamodb:us-east-1:026090539078:table/todos-dev/stream/2026-03-13T15:32:33.155",
+        "PartitionKeyType": "S",
+        "Name": "todos-dev"
+      },
+      "lastPushDirHash": "M2yHtEgJHdi4Hu3IqlJlOq4yUe8="
+    }
+  },
+  "function": {
+    "expressgraphq1": {
+      "build": true,
+      "providerPlugin": "awscloudformation",
+      "service": "Lambda",
+      "lastBuildTimeStamp": "2026-03-13T15:30:33.333Z",
+      "lastBuildType": "PROD",
+      "lastPackageTimeStamp": "2026-03-13T15:32:10.878Z",
+      "distZipFilename": "expressgraphq1-445970486c4864325469-build.zip",
+      "s3Bucket": {
+        "deploymentBucketName": "amplify-todoapp-dev-908b8-deployment",
+        "s3Key": "amplify-builds/expressgraphq1-445970486c4864325469-build.zip"
+      },
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-todoapp-dev-908b8-deployment/amplify-cfn-templates/function/expressgraphq1-cloudformation-template.json",
+        "logicalId": "functionexpressgraphq1"
+      },
+      "lastPushTimeStamp": "2026-03-13T15:35:11.228Z",
+      "output": {
+        "LambdaExecutionRoleArn": "arn:aws:iam::026090539078:role/todoappLambdaRole22373c4e-dev",
+        "Region": "us-east-1",
+        "Arn": "arn:aws:lambda:us-east-1:026090539078:function:expressgraphq1-dev",
+        "Name": "expressgraphq1-dev",
+        "LambdaExecutionRole": "todoappLambdaRole22373c4e-dev"
+      },
+      "lastPushDirHash": "flm6Ff60PSI0FijCRcGVo2kuKJc="
+    }
+  },
+  "api": {
+    "expressapi": {
+      "service": "API Gateway",
+      "providerPlugin": "awscloudformation",
+      "dependsOn": [
+        {
+          "category": "function",
+          "resourceName": "expressgraphq1",
+          "attributes": [
+            "Name",
+            "Arn"
+          ]
+        }
+      ],
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-todoapp-dev-908b8-deployment/amplify-cfn-templates/api/expressapi-cloudformation-template.json",
+        "logicalId": "apiexpressapi"
+      },
+      "lastPushTimeStamp": "2026-03-13T15:35:11.228Z",
+      "output": {
+        "ApiName": "expressapi",
+        "RootUrl": "https://6bkrna0xjd.execute-api.us-east-1.amazonaws.com/dev",
+        "ApiId": "6bkrna0xjd"
+      },
+      "lastPushDirHash": "FWGiIYDEXvGSeSANBb0MR1zW0z4="
+    }
+  }
+}

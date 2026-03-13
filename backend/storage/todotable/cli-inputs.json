@@ -1,0 +1,10 @@
+{
+  "resourceName": "todotable",
+  "tableName": "todos",
+  "partitionKey": {
+    "fieldName": "col1",
+    "fieldType": "string"
+  },
+  "gsi": [],
+  "triggerFunctions": []
+}
